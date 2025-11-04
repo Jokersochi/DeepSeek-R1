@@ -1,0 +1,31 @@
+# General
+.DS_Store
+.env
+.env.local
+.vscode
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+.pytest_cache/
+htmlcov/
+.mypy_cache/
+.dmypy.json
+.ruff_cache
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# DeepSeek-R1 specific
+/makeup-app/node_modules
+/makeup-app/dist
